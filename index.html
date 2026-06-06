@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OON Salaee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <h1>OON Salaee</h1>
+    <p>Handmade Crochet Creations</p>
+  </div>
+
+  <a class="whatsapp-btn" href="https://wa.me/918278320957" target="_blank">
+    WhatsApp Us
+  </a>
+</header>
+
+<section class="hero">
+  <h2>Handmade With Love 🧶</h2>
+  <p>Unique crochet gifts, decor and accessories</p>
+</section>
+
+<section class="products">
+
+  <div class="product">
+    <img src="images/sunflower.png" alt="Sunflower Earrings">
+    <h3>Sunflower Earrings</h3>
+    <p>₹80</p>
+    <button onclick="addToCart('Sunflower Earrings',80)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/octopus.png" alt="Octopus">
+    <h3>Reversible Octopus</h3>
+    <p>₹99</p>
+    <button onclick="addToCart('Reversible Octopus',99)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="images/evil-eye.png" alt="Evil Eye">
+    <h3>Evil Eye Charm</h3>
+    <p>₹229</p>
+    <button onclick="addToCart('Evil Eye Charm',229)">Add to Cart</button>
+  </div>
+
+</section>
+
+<section class="cart">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <h3>Total: ₹<span id="total">0</span></h3>
+
+  <input type="text" placeholder="Your Name" id="name">
+  <input type="email" placeholder="Your Email" id="email">
+  <input type="text" placeholder="Delivery Address" id="address">
+
+  <h3>Pay Using UPI</h3>
+  <p>UPI ID: 9306257034@ibl</p>
+
+  <label>Upload Payment Screenshot</label>
+  <input type="file" id="screenshot">
+
+  <button class="checkout-btn" onclick="checkout()">
+    Place Order
+  </button>
+</section>
+
+<a class="help-btn" href="mailto:oonsalaee@gmail.com">
+  Help
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
